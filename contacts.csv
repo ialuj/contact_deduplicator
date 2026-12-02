@@ -1,0 +1,21 @@
+id,name,email,phone,city
+1,María García,maria.garcia@gmail.com,+34 612 345 678,Madrid
+2,Pedro Sánchez Ruiz,pedro.sanchez@empresa.com,+34 677 900 100,Valencia
+3,Javier Ruiz,jruiz@empresa.com,,Madrid
+4,Lucía Fernández,lucia.fernandez@gmail.com,+34 600 11 22 33,Bilbao
+5,Carlos Pérez,carlos.perez@hotmail.com,+34 91 555 12 34,Madrid
+6,Maria Garcia,MARIA.GARCIA@GMAIL.COM ,612345678,Madrid
+7,Ana Torres,ana.torres@empresa.com,+34 644 222 333,Barcelona
+8,J. Ruiz,jruiz@empresa.com,655 123 456,Madrid
+9,Elena Pérez,elena.perez@gmail.com,+34 91 555 12 34,Madrid
+10,María García,maria.garcia@outlook.es,+34 699 111 222,Sevilla
+11,Lucia Fernandez,,600-112-233,Bilbao
+12,Sergio Molina,sergio.molina@gmail.com,+34 633 444 555,Zaragoza
+13,"García López, María",mgarcia@acme.es,0034 612 34 56 78,Madrid
+14,Javi Ruiz Moreno,javi.ruiz@gmail.com,+34655123456,Madrid
+15,Laura Gómez,laura.gomez@empresa.com,+34 611 000 999,Madrid
+16,Lucía F.,lfernandez@uni.eus,0034600112233,Bilbao
+17,Pedro Sanchez,p.sanchez@gmail.com,+34 666 777 888,Valencia
+18,Ana Torres Vidal,ana.torres.vidal@gmail.com,+34 655 987 654,Girona
+19,Raúl Domínguez,raul.dominguez@empresa.com,+34 622 333 444,Madrid
+20,Sergio Molina,smolina@empresa.com,633444555,Zaragoza
