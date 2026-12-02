@@ -1,0 +1,13 @@
+primary_id,merged_ids,name,emails,phones,city
+1,1;6;13,María García,maria.garcia@gmail.com | mgarcia@acme.es,0034 612 34 56 78,Madrid
+2,2,Pedro Sánchez Ruiz,pedro.sanchez@empresa.com,+34 677 900 100,Valencia
+3,3;8;14,Javi Ruiz Moreno,jruiz@empresa.com | javi.ruiz@gmail.com,+34655123456,Madrid
+4,4;11;16,Lucía Fernández,lucia.fernandez@gmail.com | lfernandez@uni.eus,+34 600 11 22 33,Bilbao
+5,5;9,Carlos Pérez,carlos.perez@hotmail.com | elena.perez@gmail.com,+34 91 555 12 34,Madrid
+7,7,Ana Torres,ana.torres@empresa.com,+34 644 222 333,Barcelona
+10,10,María García,maria.garcia@outlook.es,+34 699 111 222,Sevilla
+12,12;20,Sergio Molina,sergio.molina@gmail.com | smolina@empresa.com,+34 633 444 555,Zaragoza
+15,15,Laura Gómez,laura.gomez@empresa.com,+34 611 000 999,Madrid
+17,17,Pedro Sanchez,p.sanchez@gmail.com,+34 666 777 888,Valencia
+18,18,Ana Torres Vidal,ana.torres.vidal@gmail.com,+34 655 987 654,Girona
+19,19,Raúl Domínguez,raul.dominguez@empresa.com,+34 622 333 444,Madrid
